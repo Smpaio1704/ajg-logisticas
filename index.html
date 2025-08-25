@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>AJG Logísticas</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f7f7f7;
+    }
+
+    header {
+      background-color: #2c3e50;
+      color: white;
+      padding: 30px;
+      text-align: center;
+    }
+
+    nav {
+      background-color: #34495e;
+      text-align: center;
+      padding: 10px 0;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 20px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 40px;
+      text-align: center;
+    }
+
+    h2 {
+      color: #2c3e50;
+    }
+
+    footer {
+      background-color: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    form input, form textarea {
+      width: 80%;
+      max-width: 400px;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    button {
+      padding: 10px 20px;
+      background-color: #27ae60;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    button:hover {
+      background-color: #1e8449;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>AJG Logísticas</h1>
+    <p>Transporte com segurança, agilidade e confiança.</p>
+  </header>
+
+  <nav>
+    <a href="#sobre">Sobre</a>
+    <a href="#servicos">Serviços</a>
+    <a href="#contato">Contato</a>
+  </nav>
+
+  <section id="sobre">
+    <h2>Sobre Nós</h2>
+    <p>A AJG Logísticas é uma empresa especializada em transporte e distribuição de cargas por todo o Brasil.</p>
+  </section>
+
+  <section id="servicos">
+    <h2>Nossos Serviços</h2>
+    <ul style="list-style: none; padding: 0;">
+      <li>✔ Transporte Rodoviário</li>
+      <li>✔ Logística Reversa</li>
+      <li>✔ Armazenagem e Distribuição</li>
+      <li>✔ Rastreamento de Encomendas</li>
+    </ul>
+  </section>
+
+  <section id="contato">
+    <h2>Fale Conosco</h2>
+    <form onsubmit="enviarMensagem(event)">
+      <input type="text" id="nome" placeholder="Seu nome" required><br>
+      <input type="email" id="email" placeholder="Seu e-mail" required><br>
+      <textarea id="mensagem" placeholder="Sua mensagem" rows="4" required></textarea><br>
+      <button type="submit">Enviar</button>
+    </form>
+    <p id="resposta"></p>
+  </section>
+
+  <footer>
+    &copy; 2025 AJG Logísticas - Todos os direitos reservados
+  </footer>
+
+  <script>
+    function enviarMensagem(event) {
+      event.preventDefault();
+      const nome = document.getElementById('nome').value;
+      const resposta = document.getElementById('resposta');
+      resposta.textContent = `Obrigado, ${nome}! Entraremos em contato em breve.`;
+    }
+  </script>
+</body>
+</html>
+
